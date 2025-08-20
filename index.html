@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Music App</h1>
+
+    <div class="album-art" id="albumArt"></div>
+
+    <div class="song-info">
+      <h2 id="currentTitle">Odamblar nima deydi</h2>
+      <p id="currentArtist">Konsta</p>
+    </div>
+
+    <select id="songSelect"></select>
+
+    <audio id="audioPlayer" controls></audio>
+
+    <div class="controls">
+      <button id="playBtn">▶</button>
+      <button id="pauseBtn">⏸</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
